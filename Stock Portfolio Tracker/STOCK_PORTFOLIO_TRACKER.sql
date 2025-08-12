@@ -144,7 +144,7 @@ GROUP BY p.portfolio_id, p.portfolio_name, s.sector
 ORDER BY p.portfolio_id, sector_value DESC;
 
 -- ======================================================
--- 4. SAMPLE DATA (2025 DATES)
+-- 4. SAMPLE DATA 
 -- ======================================================
 
 -- Add some example stocks
